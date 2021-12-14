@@ -29,7 +29,9 @@ What this Reveals:
  
 
 4.	What values are relevant to your website and its privacy policy? (Note that the relevant values will depend in part on the kind of website you are building).
+
 Relevant Values:
+
 •	Entertainment: This is a hobby website. It’s intended to provide a place where people can find their favorite cards and see what people think about them. It’s predicated on a mutual enjoyment and respect of the game and other players.
 •	Experience: We want to design a website that provides a good experience and engaging content to our users. This entails most of our data collection to improve the user experience and convenience of using our website.
 •	Community: The community for MTG is important to us and we wanted our website to serve as a portal for the community to voice its opinions and thoughts about the many cards that exist. Potentially we also wanted it to perhaps increase engagement for community members and provide a place to learn. 
